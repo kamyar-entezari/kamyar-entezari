@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Kamyar Entezari 👋
 
-<!--
-**kamyar-entezari/kamyar-entezari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Medical Student | ML & Deep Learning for Computational Protein Design & Cancer Biology**
 
-Here are some ideas to get you started:
+I study medicine alongside machine learning and deep learning, focusing on building transparent, leakage-free computational pipelines for protein binding prediction, de novo protein design, and cancer genomics.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔬 Current Focus
+- **Predictive ML for Protein Binding:** Cluster-aware validation, nested CV, and biophysical/PLM feature engineering on experimental binding datasets (e.g., EGFR binders).
+- **Computational Structural Biology & Drug Design:** Exploring protein language models (`ESM-2`), generative design (`RFdiffusion`, `ProteinMPNN`), and structure prediction (`AlphaFold`, `Boltz`).
+- **Cancer Genomics & Clinical AI:** Applying deep learning and tabular ML to oncology and cardiology datasets.
+
+---
+
+### 📌 Featured Project
+- **[protein-qsar-ml-pipline](https://github.com/kamyar-entezari/protein-qsar-ml-pipline)**  
+  A leakage-audited ML pipeline for predicting EGFR binder activity using 3-mer cluster `StratifiedGroupKFold`, inner early stopping, and 5×3 Nested CV across CatBoost, LightGBM, and XGBoost.
+
+---
+
+### 🛠️ Stack
+`Python` · `PyTorch` · `scikit-learn` · `CatBoost` · `LightGBM` · `XGBoost` · `pandas` · `NumPy` · `Biopython` · `SHAP` · `Optuna`
+
+---
+
+### 📫 Connect
+- **ORCID:** [0009-0008-0516-0376](https://orcid.org/0009-0008-0516-0376)
+- **GitHub:** [@kamyar-entezari](https://github.com/kamyar-entezari)
+<!-- لینک X، LinkedIn یا YouTube رو اینجا اضافه کن -->
