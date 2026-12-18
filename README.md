@@ -27,4 +27,7 @@ I study medicine alongside machine learning and deep learning, focusing on build
 ### 📫 Connect
 - **ORCID:** [0009-0008-0516-0376](https://orcid.org/0009-0008-0516-0376)
 - **GitHub:** [@kamyar-entezari](https://github.com/kamyar-entezari)
+- **LinkedIn:** [kamyar-entezari](https://www.linkedin.com/in/kamyar-entezari)
+- **X:** [@Kamyar_Entezari](https://x.com/Kamyar_Entezari)
+- **Email:** [k.entezari22@gmail.com](mailto:k.entezari22@gmail.com)
 <!-- لینک X، LinkedIn یا YouTube رو اینجا اضافه کن -->
