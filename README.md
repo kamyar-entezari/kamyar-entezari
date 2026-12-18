@@ -14,7 +14,7 @@ I study medicine alongside machine learning and deep learning, focusing on build
 ---
 
 ### 📌 Featured Project
-- **[protein-qsar-ml-pipline](https://github.com/kamyar-entezari/protein-qsar-ml-pipline)**  
+- **[protein-qsar-ml-pipline](https://github.com/kamyar-entezari/protein-qsar-ml-pipeline)**  
   A leakage-audited ML pipeline for predicting EGFR binder activity using 3-mer cluster `StratifiedGroupKFold`, inner early stopping, and 5×3 Nested CV across CatBoost, LightGBM, and XGBoost.
 
 ---
