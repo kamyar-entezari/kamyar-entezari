@@ -1,33 +1,36 @@
-# Hi, I'm Kamyar Entezari 👋
+# Hi, I'm Kamyar Entezari
+**Medical Student | ML/DL Pipelines for Protein Binder Screening & Biomedical Datasets**
 
-**Medical Student | ML & Deep Learning for Computational Protein Design & Cancer Biology**
-
-I study medicine alongside machine learning and deep learning, focusing on building transparent, leakage-free computational pipelines for protein binding prediction, de novo protein design, and cancer genomics.
-
----
-
-### 🔬 Current Focus
-- **Predictive ML for Protein Binding:** Cluster-aware validation, nested CV, and biophysical/PLM feature engineering on experimental binding datasets (e.g., EGFR binders).
-- **Computational Structural Biology & Drug Design:** Exploring protein language models (`ESM-2`), generative design (`RFdiffusion`, `ProteinMPNN`), and structure prediction (`AlphaFold`, `Boltz`).
-- **Cancer Genomics & Clinical AI:** Applying deep learning and tabular ML to oncology and cardiology datasets.
+I study medicine alongside machine learning and deep learning, focusing on building transparent, leakage-audited pipelines for protein binding prediction and biomedical data benchmarking.
 
 ---
 
-### 📌 Featured Project
-- **[protein-qsar-ml-pipeline](https://github.com/kamyar-entezari/protein-qsar-ml-pipeline)**  
-  A leakage-audited ML pipeline for predicting EGFR binder activity using 3-mer cluster `StratifiedGroupKFold`, inner early stopping, and 5×3 Nested CV across CatBoost, LightGBM, and XGBoost.
+### Shipped Publicly
+
+**[protein-qsar-ml-pipeline](https://github.com/kamyar-entezari/protein-qsar-ml-pipeline)** (`v0.5.2`)  
+A leakage-audited ML pipeline benchmarking EGFR binder prediction on the Adaptyv Bio competition dataset:
+- Isolated sequence-homology, early-stopping, and tuning leakage (showing how AUROC dropped from an inflated **0.93** down to honest cluster-CV scores around **0.65**).
+- Fixed length confounding in ESM log-likelihood features via `esm_pll_per_res` (Spearman correlation shifted from **-0.851** to **+0.121**, standalone AUROC **0.553 → 0.727**).
+- Benchmarked regularized `LogisticRegression` against shallow GBDTs across **5×5 Repeated Cluster CV** (best AUROC **0.7736 ± 0.0760**), **username-grouped OOD** (**0.7504**), **leave-one-length-regime-out** (**0.731** mean), and a nanobody/VHH breakdown.
 
 ---
 
-### 🛠️ Stack
-`Python` · `PyTorch` · `scikit-learn` · `CatBoost` · `LightGBM` · `XGBoost` · `pandas` · `NumPy` · `Biopython` · `SHAP` · `Optuna`
+### Currently Exploring & Next Up
+- **Generative Protein Design & Filtering:** Setting up reproducible `RFD4-Proteina` binder-generation workflows paired with cloud-based scoring and refolding pipelines.
+- **Clinical & Biomedical ML:** Applying rigorous, leakage-free validation to tabular oncology and cardiology datasets.
 
 ---
 
-### 📫 Connect
-- **ORCID:** [0009-0008-0516-0376](https://orcid.org/0009-0008-0516-0376)
-- **GitHub:** [@kamyar-entezari](https://github.com/kamyar-entezari)
+### Stack
+`Python` · `PyTorch` · `scikit-learn` · `CatBoost` · `LightGBM` · `XGBoost` · `pandas` · `NumPy` · `SciPy` · `Biopython` · `Matplotlib`
+
+---
+
+### Collaboration & Contact
+Open to small-scope freelance projects (**leakage audits, dataset cleaning, baseline ML/DL benchmarking**) and research collaborations.
+
+- **Email:** k.entezari22@gmail.com
 - **LinkedIn:** [kamyar-entezari](https://www.linkedin.com/in/kamyar-entezari)
 - **X:** [@Kamyar_Entezari](https://x.com/Kamyar_Entezari)
-- **Email:** [k.entezari22@gmail.com](mailto:k.entezari22@gmail.com)
-<!-- لینک X، LinkedIn یا YouTube رو اینجا اضافه کن -->
+- **ORCID:** [0009-0008-0516-0376](https://orcid.org/0009-0008-0516-0376)
+- **GitHub:** [@kamyar-entezari](https://github.com/kamyar-entezari)
